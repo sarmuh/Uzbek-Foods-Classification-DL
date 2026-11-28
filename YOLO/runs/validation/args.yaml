@@ -1,19 +1,19 @@
 task: detect
 mode: train
-model: yolo26x.pt
+model: yolo26n.pt
 data: C:\Users\user\Мой диск\Data Sayns\Uzbek-Foods-Classification-DL\YOLO\data.yaml
 epochs: 50
 time: null
 patience: 5
-batch: 2
+batch: 16
 imgsz: 640
 save: true
 save_period: -1
 cache: false
 device: ""
-workers: 0
+workers: 8
 project: C:\Users\user\Мой диск\Data Sayns\Uzbek-Foods-Classification-DL\YOLO\runs
-name: palov_sinov-2
+name: validation
 exist_ok: false
 pretrained: true
 cls_remap: true
@@ -112,4 +112,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: tracktrack.yaml
-save_dir: C:\Users\user\Мой диск\Data Sayns\Uzbek-Foods-Classification-DL\YOLO\runs\palov_sinov-2
+save_dir: C:\Users\user\Мой диск\Data Sayns\Uzbek-Foods-Classification-DL\YOLO\runs\validation

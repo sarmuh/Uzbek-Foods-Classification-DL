@@ -1,7 +1,13 @@
-path: "C:/Users/user/Мой диск/Data Sayns/Uzbek-Foods-Classification-DL/YOLO/palov_dataset"
+path: "C:/Users/user/Мой диск/Data Sayns/Uzbek-Foods-Classification-DL/YOLO/dataset"
 
 train: "images/train"
 val: "images/val"
 
 names:
   0: Palov
+  1: Manti
+  2: Lagmon
+  3: Perashka
+  4: Shashlik
+  5: Shorva
+  6: Somsa

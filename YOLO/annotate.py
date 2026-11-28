@@ -11,7 +11,7 @@ LOYIHA_PAPKA = Path(__file__).resolve().parent
 RASM_PAPKA = LOYIHA_PAPKA / "qayerdan olinsin rasmlar"
 LABEL_PAPKA = LOYIHA_PAPKA / "qayerga saqlansin"
 
-CLASS_ID = 1  # Bizning sinf tartibimizda: Palov = 2
+CLASS_ID = 0  # data.yaml: Palov = 0
 
 OYNA_NOMI = "Palov | ENTER: ramkani qabul qilish | ESC: keyingi rasm"
 
